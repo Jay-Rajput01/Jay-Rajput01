@@ -24,6 +24,8 @@
 - 💻 Focused on **Backend Development and DevOps**
 - 🔭 Currently building an **AI-powered document privacy and sensitive data detection tool**
 - 🌱 Learning **Backend Development and Data Structures & Algorithms**
+- ☁️ Exploring **Cloud Computing and AI Integration**
+- 🎯 Interested in building scalable, practical and impactful software solutions.
 
 ---
 
@@ -57,9 +59,18 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 Alert Engine AI
+### 🚨 Pluggable Rule-Based Alert Engine
 
-An AI-focused project currently under development.
+A reusable, multithreaded Java notification framework that evaluates configurable rules concurrently and triggers automated alerts.
+
+- 🔌 **Pluggable Rules:** Add custom alert conditions without modifying the core engine.
+- ⚡ **Multithreading:** Evaluate multiple rules concurrently with isolated execution.
+- 💾 **Database Logging:** Store alert history using SQLite and JDBC.
+- 🔔 **Webhook Integration:** Send automated notifications to external services like Slack and Discord.
+- 🤫 **Smart Throttling:** Prevent repeated alerts using configurable cooldowns.
+- ⚙️ **Dynamic Configuration:** Manage thresholds, webhooks and cooldowns through JSON configuration.
+
+**Tech Stack:** Java 17 | Maven | SQLite | JDBC | JUnit 5 | JSON
 
 ---
 
@@ -94,6 +105,7 @@ An AI-focused project currently under development.
 <p align="center">
   <i>Building. Learning. Solving. Improving — one commit at a time.</i>
 </p>
+
 
 
 
