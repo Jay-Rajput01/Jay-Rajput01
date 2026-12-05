@@ -24,8 +24,6 @@
 - 💻 Focused on **Backend Development and DevOps**
 - 🔭 Currently building an **AI-powered document privacy and sensitive data detection tool**
 - 🌱 Learning **Backend Development and Data Structures & Algorithms**
-- ☁️ Exploring **Cloud Computing and AI Integration**
-- 🎯 Interested in building scalable, practical and impactful software solutions.
 
 ---
 
