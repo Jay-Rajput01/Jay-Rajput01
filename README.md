@@ -77,15 +77,14 @@ A reusable, multithreaded Java notification framework that evaluates configurabl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/github/repos/Jay-Rajput01?style=for-the-badge&logo=github&label=Public%20Repositories" alt="Public Repositories"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Jay-Rajput01&query=$.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&color=181717" alt="Public Repositories"/>
+
   <img src="https://img.shields.io/github/stars/Jay-Rajput01?style=for-the-badge&logo=github&label=Stars%20Received" alt="Stars Received"/>
 </p>
 
 <p align="center">
   <img src="https://gitshine.com/card/Jay-Rajput01?theme=night" alt="GitHub Contributions, Streak and Statistics" width="100%"/>
 </p>
-
----
 
 <!-- ==================== CONNECT ==================== -->
 
