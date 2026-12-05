@@ -3,12 +3,9 @@
 
 <h1 align="center">Hi 👋, I'm Jay Rajput</h1>
 
-<h3 align="center">Full-Stack Developer | AI Integration | DSA & Problem Solving</h3>
+<h3 align="center">Full-Stack Developer | DSA & Problem Solving</h3>
 
 <p align="center">
-  <a href="https://github.com/Jay-Rajput01">
-    <img src="https://img.shields.io/badge/GitHub-Jay--Rajput01-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
   <a href="https://www.linkedin.com/in/jayrajput02/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
@@ -24,7 +21,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech CSE student at **VIT Bhopal University**
-- 💻 Focused on **Full-Stack Development and Software Engineering**
+- 💻 Focused on **Backend Development and DevOps**
 - 🔭 Currently building an **AI-powered document privacy and sensitive data detection tool**
 - 🌱 Learning **Backend Development and Data Structures & Algorithms**
 - ☁️ Exploring **Cloud Computing and AI Integration**
@@ -38,22 +35,22 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts" alt="Programming Languages"/>
 </p>
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend Technologies"/>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="Frontend Technologies"/>
 </p>
 
 ### Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Backend and Databases"/>
+  <img src="https://skillicons.dev/icons?i=nextjs,nodejs,express,mongodb,mysql,postgres" alt="Backend and Databases"/>
 </p>
 
-### Cloud, Tools & Platforms
+### Tools, Cloud & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,git,github,linux,figma" alt="Cloud and Development Tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,figma,aws,azure" alt="Tools and Cloud Platforms"/>
 </p>
 
 ---
@@ -62,21 +59,9 @@
 
 ## 🚀 Featured Projects
 
-### 🔐 AI-Powered Document Privacy & Sensitive Data Detection
+### 🤖 Alert Engine AI
 
-An intelligent document analysis tool designed to identify sensitive information in uploaded files and help prevent accidental data exposure.
-
-- Detects sensitive information using OCR, Regex and NLP-based techniques.
-- Identifies personal information and confidential credentials.
-- Provides privacy risk assessment and redaction suggestions.
-
-### 🛡️ Machine Learning-Based Intrusion Detection System
-
-A machine learning-powered network intrusion detection system designed to identify potentially malicious network traffic.
-
-- Implements a Random Forest classification model.
-- Analyzes network traffic to identify suspicious activity.
-- Integrates a Flask-based web interface.
+An AI-focused project currently under development.
 
 ---
 
@@ -100,9 +85,6 @@ A machine learning-powered network intrusion detection system designed to identi
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/Jay-Rajput01">
-    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
-  </a>
   <a href="https://www.linkedin.com/in/jayrajput02/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
   </a>
@@ -114,6 +96,7 @@ A machine learning-powered network intrusion detection system designed to identi
 <p align="center">
   <i>Building. Learning. Solving. Improving — one commit at a time.</i>
 </p>
+
 
 
 
