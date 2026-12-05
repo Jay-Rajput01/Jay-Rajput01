@@ -1,23 +1,119 @@
-# Hi 👋, I'm Jay Rajput
 
-### Full-Stack Developer | DSA & Problem Solving
+<!-- ==================== HEADER ==================== -->
 
-- 🔭 I'm currently working on **Building an AI-powered document privacy and sensitive data detection tool**
+<h1 align="center">Hi 👋, I'm Jay Rajput</h1>
 
-- 🌱 I'm currently learning **Learning Backend Development & DSA**
+<h3 align="center">Full-Stack Developer | AI Integration | DSA & Problem Solving</h3>
 
-- 📫 How to reach me **jayrajput.tech@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/Jay-Rajput01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Jay-Rajput01" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/Jay Rajput" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Jay Rajput" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/Jay_Rajput" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Jay_Rajput" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/Jay-Rajput01">
+    <img src="https://img.shields.io/badge/GitHub-Jay--Rajput01-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/jayrajput02/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:jayrajput.tech@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matlab" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=matlab" alt="matlab" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Jay-Rajput01&" alt="Jay-Rajput01" /></p>
+<!-- ==================== ABOUT ME ==================== -->
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE student at **VIT Bhopal University**
+- 💻 Focused on **Full-Stack Development and Software Engineering**
+- 🔭 Currently building an **AI-powered document privacy and sensitive data detection tool**
+- 🌱 Learning **Backend Development and Data Structures & Algorithms**
+- ☁️ Exploring **Cloud Computing and AI Integration**
+- 🎯 Interested in building scalable, practical and impactful software solutions.
+
+---
+
+<!-- ==================== TECHNOLOGIES ==================== -->
+
+## 🛠️ Languages and Technologies
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="Programming Languages"/>
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend Technologies"/>
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Backend and Databases"/>
+</p>
+
+### Cloud, Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,git,github,linux,figma" alt="Cloud and Development Tools"/>
+</p>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+### 🔐 AI-Powered Document Privacy & Sensitive Data Detection
+
+An intelligent document analysis tool designed to identify sensitive information in uploaded files and help prevent accidental data exposure.
+
+- Detects sensitive information using OCR, Regex and NLP-based techniques.
+- Identifies personal information and confidential credentials.
+- Provides privacy risk assessment and redaction suggestions.
+
+### 🛡️ Machine Learning-Based Intrusion Detection System
+
+A machine learning-powered network intrusion detection system designed to identify potentially malicious network traffic.
+
+- Implements a Random Forest classification model.
+- Analyzes network traffic to identify suspicious activity.
+- Integrates a Flask-based web interface.
+
+---
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://img.shields.io/github/repos/Jay-Rajput01?style=for-the-badge&logo=github&label=Public%20Repositories" alt="Public Repositories"/>
+  <img src="https://img.shields.io/github/stars/Jay-Rajput01?style=for-the-badge&logo=github&label=Stars%20Received" alt="Stars Received"/>
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/card/Jay-Rajput01?theme=night" alt="GitHub Contributions, Streak and Statistics" width="100%"/>
+</p>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Jay-Rajput01">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/jayrajput02/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:jayrajput.tech@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Building. Learning. Solving. Improving — one commit at a time.</i>
+</p>
+
 
 
